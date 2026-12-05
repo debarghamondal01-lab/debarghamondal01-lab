@@ -1,15 +1,45 @@
-# 💫 About Me:
-Hey there, I'm Debargha 👋<br><br>I'm a Computer Science & Engineering undergrad building code-driven tools, visual simulations, and automated workflows.<br>CSE student & builder who likes turning logic into visuals and manual chores into automation.<br><br>- 💻 What I build: Procedural simulations, creative code experiments, and Python/automation pipelines.<br>- ⚙️ How I work: Turning repetitive tasks into clean, automated scripts—from idea to execution.<br>- 🧠 Always exploring: Algorithms, system design, graphics/visuals, and practical developer tooling.<br>- 🤝 Open to: Interesting tech collaborations, open-source ideas, and cool engineering problems.<br>> Automate the boring stuff, experiment with the interesting stuff, and ship what works.*<br><br>- 🐍 Daily drivers: Python, scripting, and automation workflows<br>- 🎨 Side quests: Procedural visuals, simulations, and clean UI/UX<br>- 🔍 Currently diving deeper into: Core CS fundamentals, problem-solving, and scalable code
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Debargha Mondal — Computer Science, software and visual experiments" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://debarghamondal01-lab.github.io/">PORTFOLIO ↗</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/debargha-mondal-226851436/">LINKEDIN ↗</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:debarghamondal01@gmail.com">EMAIL ↗</a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=debarghamondal01-lab&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=debarghamondal01-lab&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=debarghamondal01-lab&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## A little about me
+
+I'm a Computer Science & Engineering student interested in building useful software at the intersection of algorithms, machine learning, and interactive experiences.
+
+I enjoy understanding how things work, turning ideas into working systems, and refining the details that make a project feel complete.
+
+## Selected work
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [Digit Vision](https://github.com/debarghamondal01-lab/digit-vision) | Handwritten digit recognition with an interactive 3D neural-network and voxel visualizer. | Python · TensorFlow · FastAPI · Three.js |
+| [Skyscrapers CSP](https://github.com/debarghamondal01-lab/skyscrapers-csp) | A logic puzzle built around constraint-satisfaction algorithms. | Python · FastAPI · JavaScript |
+| [Stark Arc Lab](https://github.com/debarghamondal01-lab/stark-arc-lab) | An interactive 3D WebGL reactor workbench and armor showcase. | React · Three.js · WebGL |
+| [Fake Job Detector](https://github.com/debarghamondal01-lab/fake-job-detector) | NLP classification for potentially fraudulent job postings. | Python · scikit-learn |
+| [AI Resume Analyzer](https://github.com/debarghamondal01-lab/ai-resume-analyzer) | Compares a resume with a job description and surfaces missing skills. | Python · Gemini API |
+| [ESP32 Bluetooth Car](https://github.com/debarghamondal01-lab/ESP32_Bluetooth_Car) | Bluetooth-controlled car project with code and circuit documentation. | ESP32 · Embedded systems |
+
+## Tools I work with
+
+**Languages**  
+Python · C · C++ · JavaScript · Java · Rust
+
+**Machine learning & data**  
+TensorFlow · Keras · scikit-learn · NumPy · pandas
+
+**Web & engineering**  
+FastAPI · React · Three.js · HTML · CSS · Git · GitHub
 
 ---
-[![](https://komarev.com/ghpvc/?username=debarghamondal01-lab&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <a href="https://debarghamondal01-lab.github.io/"><strong>Explore the interactive portfolio →</strong></a>
+</p>
