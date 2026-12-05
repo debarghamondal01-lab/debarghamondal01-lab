@@ -1,32 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 68" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 84" width="100%">
   <defs>
     <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060b18"/>
-      <stop offset="100%" stop-color="#0c152b"/>
+      <stop offset="100%" stop-color="#0c162d"/>
     </linearGradient>
     <linearGradient id="tSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
       <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="tc"><rect width="290" height="68" rx="6"/></clipPath>
+    <clipPath id="tc"><rect width="220" height="84" rx="6"/></clipPath>
   </defs>
   <style>
     .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
-    .disp { font-family: 'Segoe UI', system-ui, sans-serif; }
+    .disp { font-family: 'Segoe UI Black', 'Arial Black', 'Segoe UI', system-ui, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, sans-serif; }
     .gl { animation: glide 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
     .ar { animation: nudge 2.2s ease-in-out infinite; }
-    @keyframes glide { 0% { transform: translateX(-140px); } 100% { transform: translateX(340px); } }
+    @keyframes glide { 0% { transform: translateX(-110px); } 100% { transform: translateX(270px); } }
     @keyframes nudge { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(4px); } }
   </style>
   <g clip-path="url(#tc)">
-    <rect width="290" height="68" rx="6" fill="url(#tBg)"/>
-    <rect x="0" y="0" width="4" height="68" fill="#60a5fa"/>
-    <rect width="90" height="68" fill="url(#tSweep)" class="gl"/>
-    <text x="18" y="21" fill="#60a5fa" font-size="9.5" font-weight="700" letter-spacing="1.6" class="mono">CODEBASE</text>
-    <text x="18" y="42" fill="#ffffff" font-size="14.5" font-weight="800" class="disp">All Repositories</text>
-    <text x="18" y="57" fill="#94a3b8" font-size="10" class="mono">14 public repos</text>
-    <text x="268" y="40" text-anchor="end" fill="#60a5fa" font-size="15" font-weight="700" class="mono ar">-&gt;</text>
-    <rect x="0.8" y="0.8" width="288.4" height="66.4" rx="6" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+    <rect width="220" height="84" rx="6" fill="url(#tBg)"/>
+    <rect x="0" y="0" width="5" height="84" fill="#60a5fa"/>
+    <rect width="80" height="84" fill="url(#tSweep)" class="gl"/>
+    <text x="16" y="24" fill="#60a5fa" font-size="12" font-weight="800" letter-spacing="1.2" class="mono">CODEBASE</text>
+    <text x="16" y="49" fill="#ffffff" font-size="18.5" font-weight="900" class="disp">Repositories</text>
+    <text x="16" y="70" fill="#cbd5e1" font-size="12.5" font-weight="600" class="sans">14 Public Repos</text>
+    <text x="206" y="49" text-anchor="end" fill="#60a5fa" font-size="17" font-weight="900" class="mono ar">-&gt;</text>
+    <rect x="1" y="1" width="218" height="82" rx="6" fill="none" stroke="#1e293b" stroke-width="1.6"/>
   </g>
 </svg>
