@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 86" width="100%">
+  <defs>
+    <linearGradient id="ccBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="100%" stop-color="#0b1429"/>
+    </linearGradient>
+    <linearGradient id="ccSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ccc"><rect width="588" height="86" rx="8"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .disp { font-family: 'Segoe UI', system-ui, sans-serif; }
+    .sw { animation: swp 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .ar { animation: ndg 2s ease-in-out infinite; }
+    @keyframes swp { 0% { transform: translateX(-180px); } 100% { transform: translateX(680px); } }
+    @keyframes ndg { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(5px); } }
+  </style>
+  <g clip-path="url(#ccc)">
+    <rect width="588" height="86" rx="8" fill="url(#ccBg)"/>
+    <rect width="140" height="86" fill="url(#ccSweep)" class="sw"/>
+    <rect x="0" y="0" width="4" height="86" fill="#38bdf8"/>
+    <rect x="20" y="21" width="44" height="44" rx="6" fill="#0d1830" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="42" y="48" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="800" class="mono">3D</text>
+    <text x="82" y="39" fill="#ffffff" font-size="17" font-weight="800" class="disp">Stark Arc Lab</text>
+    <text x="82" y="60" fill="#94a3b8" font-size="12" class="mono">Launch live interactive 3D WebGL showcase</text>
+    <text x="562" y="49" text-anchor="end" fill="#38bdf8" font-size="18" font-weight="700" class="mono ar">-&gt;</text>
+    <rect x="0.8" y="0.8" width="586.4" height="84.4" rx="8" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
