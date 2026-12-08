@@ -83,3 +83,12 @@
   <a href="https://stark-arc-lab.vercel.app"><img src="./assets/link-3dlab.svg" width="49.2%" alt="Launch Stark Arc Lab"/></a>
   <a href="https://github.com/=repositories"><img src="./assets/link-github.svg" width="49.2%" alt="View GitHub Repositories"/></a>
 </div>
+
+<br/>
+
+<div align="center">
+  <h3>Contributions &amp; Activity</h3>
+  <p>Active repositories under <a href="https://github.com/debarghamondal01-lab">debarghamondal01-lab</a>: <code>sim-bot</code>, <code>sim-arcade-bot</code>, <code>shorts-bot</code>, <code>relax-bot</code>, <code>finance-stickman-bot</code>, and <code>red-thread-files-bot</code>.</p>
+  <p>Contribution activity tracks commits, pull requests, and workflow updates across accessible repositories.</p>
+  <img src="https://streak-stats.demolab.com?user=debarghamondal01-lab&hide_border=true&background=020817&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E2E8F0&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="GitHub Contribution Streak" />
+</div>
