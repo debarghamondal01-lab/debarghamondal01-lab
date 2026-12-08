@@ -86,7 +86,7 @@
 
 <br/>
 <div align="center">
-  <img src="./assets/contributions-header.svg" alt="Contributions and Activity" width="100%" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=debarghamondal01-lab&hide_border=true&background=020817&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E2E8F0&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="GitHub Contribution Streak" />
+  <a href="https://github.com/debarghamondal01-lab"><img src="./assets/contributions-header.svg" alt="Contributions and Activity" width="100%" /></a>
+  <br/><br/>
+  <a href="https://github.com/debarghamondal01-lab"><img src="https://streak-stats.demolab.com?user=debarghamondal01-lab&hide_border=true&background=040B16&stroke=16283E&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=F8FAFC&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="GitHub Contribution Streak" /></a>
 </div>
