@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="72" viewBox="0 0 900 72" role="img" aria-label="Contributions and Activity">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020817"/>
+      <stop offset="50%" stop-color="#071329"/>
+      <stop offset="100%" stop-color="#020817"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020817" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#020817" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="70" rx="8" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="450" y="34" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" text-anchor="middle">CONTRIBUTIONS &amp; ACTIVITY</text>
+  <text x="450" y="54" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" letter-spacing="1" text-anchor="middle">COMMITS, PULL REQUESTS AND AUTOMATION WORKFLOWS</text>
+  <line x1="220" y1="64" x2="680" y2="64" stroke="url(#lineGrad)" stroke-width="1.5"/>
+</svg>
