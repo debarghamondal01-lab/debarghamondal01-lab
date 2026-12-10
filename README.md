@@ -1,92 +1,12 @@
-<div align="center">
-  <img src="./assets/hero-banner.svg" alt="Debargha Mondal Hero Banner" width="100%" />
-</div>
+﻿# Debargha Mondal
 
-<div align="center">
-  <a href="https://stark-arc-lab.vercel.app"><img src="./assets/dock-3dlab.svg" width="24.2%" alt="Launch Stark Arc Lab 3D"/></a>
-  <a href="https://www.linkedin.com/in/debargha-mondal-226851436/"><img src="./assets/dock-linkedin.svg" width="24.2%" alt="LinkedIn Profile"/></a>
-  <a href="mailto:debarghamondal01@gmail.com"><img src="./assets/dock-email.svg" width="24.2%" alt="Email Debargha"/></a>
-  <a href="https://github.com/=repositories"><img src="./assets/dock-repos.svg" width="24.2%" alt="All Repositories"/></a>
-</div>
+Python developer and automation builder based in Kolkata, India. Focused on scheduled automation workflows, backend tooling, and web applications.
 
-<br/>
+## Core Focus
+- Python scripting and workflow automation
+- GitHub Actions and scheduled cron triggers
+- Web development and deployment
 
-<div align="center">
-  <img src="./assets/split-showcase.svg" alt="Ideas Built Different and Beyond the Commit" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/tech-constellation.svg" alt="3D Tech Constellation and Stack Matrix" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/projects-header.svg" alt="Things I've Built Header" width="100%" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/debarghamondal01-lab/debarghamondal01-lab.github.io"><img src="./assets/project-card-1.svg" width="49.2%" alt="debarghamondal01-lab.github.io"/></a>
-  <a href="https://digit-vision-five.vercel.app"><img src="./assets/project-card-2.svg" width="49.2%" alt="digit-vision"/></a>
-  <br/>
-  <a href="https://stark-arc-lab.vercel.app"><img src="./assets/project-card-3.svg" width="49.2%" alt="stark-arc-lab"/></a>
-  <a href="https://github.com/debarghamondal01-lab/lumen"><img src="./assets/project-card-4.svg" width="49.2%" alt="lumen"/></a>
-</div>
-
-<br/>
-
-<details>
-  <summary><b>01 // Inspect Stark Arc Lab (Interactive 3D WebGL Architecture)</b></summary>
-  <br/>
-
-  * **Live Experience**: [stark-arc-lab.vercel.app](https://stark-arc-lab.vercel.app)
-  * **Tech Stack**: React, Vite, Three.js, Postprocessing, custom GLB/FBX armor rigging, and spatial audio.
-  * **Highlights**: Interactive cursor-movable 3D armor plates, custom MK-V Titanium-Gold Centurion model, repulsor and unibeam effects, and custom interactive 3D 404 interface.
-</details>
-
-<details>
-  <summary><b>02 // Inspect Digit Vision (ML Inference &amp; 3D UI Transition)</b></summary>
-  <br/>
-
-  * **Repository**: [github.com/debarghamondal01-lab/digit-vision](https://github.com/debarghamondal01-lab/digit-vision)
-  * **Tech Stack**: FastAPI, TensorFlow, NumPy, Pillow, Pydantic, Uvicorn.
-  * **Highlights**: Handwritten digit recognition pipeline paired with custom 3D animations and glass-fracture dark/light theme transitions.
-</details>
-
-<details>
-  <summary><b>03 // Inspect Autopilot Cloud Bot Fleet (4 Automated Channels)</b></summary>
-  <br/>
-
-  * **Repositories**: [sim-bot](https://github.com/debarghamondal01-lab/sim-bot) | [finance-stickman-bot](https://github.com/debarghamondal01-lab/finance-stickman-bot) | [relax-bot](https://github.com/debarghamondal01-lab/relax-bot)
-  * **Tech Stack**: Python, PIL, NumPy, SoundFile, FFmpeg, GitHub Actions, external cURL cron triggers.
-  * **Highlights**: End-to-end programmatic stickman frame rendering, TTS audio synchronization, and zero-touch scheduled cloud publishing.
-</details>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/builder-credentials.svg" alt="Swinging 3D Lanyard Builder Pass and Live Telemetry" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/connect-hero.svg" alt="Let's Connect" width="100%" />
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/debargha-mondal-226851436/"><img src="./assets/link-linkedin.svg" width="49.2%" alt="Connect on LinkedIn"/></a>
-  <a href="mailto:debarghamondal01@gmail.com"><img src="./assets/link-email.svg" width="49.2%" alt="Email Debargha"/></a>
-  <br/>
-  <a href="https://stark-arc-lab.vercel.app"><img src="./assets/link-3dlab.svg" width="49.2%" alt="Launch Stark Arc Lab"/></a>
-  <a href="https://github.com/=repositories"><img src="./assets/link-github.svg" width="49.2%" alt="View GitHub Repositories"/></a>
-</div>
-
-<br/>
-<div align="center">
-  <a href="https://github.com/debarghamondal01-lab"><img src="./assets/contributions-header.svg" alt="Contributions and Activity" width="100%" /></a>
-  <br/><br/>
-  <a href="https://github.com/debarghamondal01-lab"><img src="https://streak-stats.demolab.com?user=debarghamondal01-lab&hide_border=true&background=040B16&stroke=16283E&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=F8FAFC&currStreakNum=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="GitHub Contribution Streak" /></a>
-</div>
+## Links
+- GitHub: https://github.com/debarghamondal01-lab
+- Website: https://debarghamondal01-lab.github.io
