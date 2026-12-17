@@ -6,7 +6,7 @@
   <a href="https://stark-arc-lab.vercel.app"><img src="./assets/dock-3dlab.svg" width="24.2%" alt="Launch Stark Arc Lab 3D"/></a>
   <a href="https://www.linkedin.com/in/debargha-mondal-226851436/"><img src="./assets/dock-linkedin.svg" width="24.2%" alt="LinkedIn Profile"/></a>
   <a href="mailto:debarghamondal01@gmail.com"><img src="./assets/dock-email.svg" width="24.2%" alt="Email Debargha"/></a>
-  <a href="https://github.com/=repositories"><img src="./assets/dock-repos.svg" width="24.2%" alt="All Repositories"/></a>
+  <a href="https://github.com/debarghamondal01-lab?tab=repositories"><img src="./assets/dock-repos.svg" width="24.2%" alt="All Repositories"/></a>
 </div>
 
 <br/>
@@ -81,7 +81,7 @@
   <a href="mailto:debarghamondal01@gmail.com"><img src="./assets/link-email.svg" width="49.2%" alt="Email Debargha"/></a>
   <br/>
   <a href="https://stark-arc-lab.vercel.app"><img src="./assets/link-3dlab.svg" width="49.2%" alt="Launch Stark Arc Lab"/></a>
-  <a href="https://github.com/=repositories"><img src="./assets/link-github.svg" width="49.2%" alt="View GitHub Repositories"/></a>
+  <a href="https://github.com/debarghamondal01-lab?tab=repositories"><img src="./assets/link-github.svg" width="49.2%" alt="View GitHub Repositories"/></a>
 </div>
 
 <br/>
